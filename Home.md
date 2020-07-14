@@ -1,6 +1,5 @@
 ### Branch Strategy for test code management
 
-![Github Test Project Branch Structure](https://github.com/ocean-network-express/OTSK-TAS-RESOURCE/blob/master/images/github-testproject-branch2.png)
 ![Github Test Project Branch Structure](https://github.com/mantakorea/TAS/blob/master/OTSK-TAS-RESOURCE/images/github-testproject-branch2.png)
 ***
 
