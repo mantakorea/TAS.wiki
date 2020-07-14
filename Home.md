@@ -32,5 +32,5 @@
 ### Test Project Deployment (Github -> TestProject) Structure
 
 
-![Test Code Deployment Diagram](https://github.com/ocean-network-express/OTSK-TAS-RESOURCE/blob/master/images/github-testproject-testjob.png)
+![Test Code Deployment Diagram](https://github.com/mantakorea/TAS/blob/master/OTSK-TAS-RESOURCE/images/github-testproject-testjob.png)
 
