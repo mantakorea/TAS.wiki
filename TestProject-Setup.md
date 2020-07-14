@@ -1,4 +1,4 @@
-### c
+### TestProject Setup
 
 1. Register to [TestProject](https://app.testproject.io/#/home)
 1. Login to TestProject
