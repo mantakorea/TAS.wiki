@@ -40,7 +40,7 @@ public class BasicTest implements WebTest {
 
 ### Test Project
 
-![Project Structure](https://github.com/ocean-network-express/OTSK-TAS-RESOURCE/blob/master/images/Project%20Structure.PNG)
+![Project Structure](https://github.com/mantakorea/TAS/blob/master/OTSK-TAS-RESOURCE/images/Project%20Structure.PNG)
 
 
 * **Project Name** 
