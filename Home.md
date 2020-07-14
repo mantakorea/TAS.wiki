@@ -2,6 +2,8 @@
 
 ![Github Test Project Branch Structure](https://github.com/ocean-network-express/OTSK-TAS-RESOURCE/blob/master/images/github-testproject-branch2.png)
 
+(https://github.com/mantakorea/TAS/blob/master/OTSK-TAS-RESOURCE/images/Import.png)
+
 ***
 
 1. Basically, TAS test script codes follow [Git flow v2](https://docs.google.com/presentation/d/10c6cw5VZp4bYIwEdA-MdO2hxoVyn12Qu5cxtrLHV3BY/edit#slide=id.p6).
