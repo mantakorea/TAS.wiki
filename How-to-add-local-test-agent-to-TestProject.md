@@ -10,25 +10,25 @@
 
 **1. Goto TestProject's Agents page.**
 
-![](https://github.com/ocean-network-express/OTSK-TAS-RESOURCE/blob/master/images/LocalTestAgent/testproject_agent_install_001.png?raw=true)
+![](https://github.com/mantakorea/TAS/blob/master/OTSK-TAS-RESOURCE/images/LocalTestAgent/testproject_agent_install_001.png?raw=true)
 
 **2. Click + Register Agent menu, then the below screen will be displayed**
 
-![](https://github.com/ocean-network-express/OTSK-TAS-RESOURCE/blob/master/images/LocalTestAgent/testproject_agent_install_002.png?raw=true)
+![](https://github.com/mantakorea/TAS/blob/master/OTSK-TAS-RESOURCE/images/LocalTestAgent/testproject_agent_install_002.png?raw=true)
 
 **3. Enter agent alias and click Save button**
 
 **4. Registration fail message is shown. When the below screen is shown, run local test agent. And then click Retry button.**
 
-![](https://github.com/ocean-network-express/OTSK-TAS-RESOURCE/blob/master/images/LocalTestAgent/testproject_agent_install_003.png?raw=true)
+![](https://github.com/mantakorea/TAS/blob/master/OTSK-TAS-RESOURCE/images/LocalTestAgent/testproject_agent_install_003.png?raw=true)
 
 **5. OK, if the below screen is shown.**
 
-![](https://github.com/ocean-network-express/OTSK-TAS-RESOURCE/blob/master/images/LocalTestAgent/testproject_agent_install_004.png?raw=true)
+![](https://github.com/mantakorea/TAS/blob/master/OTSK-TAS-RESOURCE/images/LocalTestAgent/testproject_agent_install_004.png?raw=true)
 
 **6. If step No.5 is OK, you will see the registered test agent like below.**
 
-![](https://github.com/ocean-network-express/OTSK-TAS-RESOURCE/blob/master/images/LocalTestAgent/testproject_agent_install_005.png?raw=true)
+![](https://github.com/mantakorea/TAS/blob/master/OTSK-TAS-RESOURCE/images/LocalTestAgent/testproject_agent_install_005.png?raw=true)
 
 
 
