@@ -2,7 +2,7 @@
 
 ![Github Test Project Branch Structure](https://github.com/ocean-network-express/OTSK-TAS-RESOURCE/blob/master/images/github-testproject-branch2.png)
 
-(https://github.com/mantakorea/TAS/blob/master/OTSK-TAS-RESOURCE/images/Import.png)
+![](https://github.com/mantakorea/TAS/blob/master/OTSK-TAS-RESOURCE/images/Import.png)
 
 ***
 
